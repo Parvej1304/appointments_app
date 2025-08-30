@@ -1,33 +1,31 @@
-### Appointments App
+# Appointments App
 
-Appointment Web Portal
+A Frappe 15 app for managing clinics, doctors, and appointments with queue management.
 
-### Installation
+## Features
+- Manage clinics, doctors, and shifts
+- Appointment queue system
+- Dashboard for appointment analytics
+- REST API endpoints (extendable)
 
-You can install this app using the [bench](https://github.com/frappe/bench) CLI:
-
+## Installation
+From your bench directory:
 ```bash
-cd $PATH_TO_YOUR_BENCH
-bench get-app $URL_OF_THIS_REPO --branch develop
-bench install-app appointments_app
-```
+cd ~/frappe-bench
+bench get-app appointments_app https://github.com/your-username/appointments_app.git
+bench --site your-site.localhost install-app appointments_app
+Development
+To run in developer mode:
 
-### Contributing
+bash
+Copy code
+cd ~/frappe-bench
+bench start
+API Usage
+Example API (after login with token or session):
 
-This app uses `pre-commit` for code formatting and linting. Please [install pre-commit](https://pre-commit.com/#installation) and enable it for this repository:
-
-```bash
-cd apps/appointments_app
-pre-commit install
-```
-
-Pre-commit is configured to use the following tools for checking and formatting your code:
-
-- ruff
-- eslint
-- prettier
-- pyupgrade
-
-### License
-
-mit
+http
+Copy code
+GET /api/resource/Appointment
+License
+MIT License

@@ -1,7 +1,39 @@
-.DS_Store
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+env/
+venv/
+ENV/
+.venv/
+
+# Node modules
+node_modules/
+*.log
+
+# Frappe & Bench
+sites/
+logs/
+*.log
 *.pyc
-*.egg-info
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Backup files
 *.swp
-tags
-node_modules
-__pycache__
+*.swo
+*.bak
+*.tmp
+
+# IDE / Editor
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
